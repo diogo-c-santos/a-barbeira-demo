@@ -7,271 +7,279 @@
   <title>A Barbeira | Oliveirinha, Aveiro</title>
   <meta
     name="description"
-    content="A Barbeira em Oliveirinha, Aveiro. Barbearia conduzida por Dalila Marques: cortes para homem e criança, barba tradicional e marcações por telefone."
+    content="A Barbeira em Oliveirinha, Aveiro. Barbearia tradicional conduzida por Marta Dalila: cortes de cabelo para homem e criança, barba aparada e barbear clássico com toalha quente."
   >
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
     rel="stylesheet"
   >
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Saltar para o conteúdo principal</a>
+  <a class="skip-link" href="#servicos">Saltar para o quadro de serviços</a>
 
   <div class="demo-banner" role="note">Proposta de demonstração, não oficial</div>
+  <div class="barber-ribbon" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#topo" class="brand" aria-label="A Barbeira — início">
-        <span class="brand-mark" aria-hidden="true">AB</span>
-        <span class="brand-name">A Barbeira</span>
-      </a>
+  <header id="topo" class="masthead">
+    <div class="container masthead-inner">
+      <div class="masthead-meta">
+        <span>Oliveirinha, Aveiro · Rua Prof.ª Justa Ferreira Dias, n.º 72</span>
+        <a class="masthead-phone" href="tel:+351919111116">919 111 116</a>
+      </div>
 
-      <button
-        type="button"
-        class="menu-toggle"
-        aria-expanded="false"
-        aria-controls="navegacao-principal"
-        aria-label="Abrir menu de navegação"
-      >
-        <span class="menu-toggle-line" aria-hidden="true"></span>
-        <span class="menu-toggle-line" aria-hidden="true"></span>
-      </button>
+      <div class="masthead-title-wrap">
+        <svg
+          class="masthead-emblem"
+          viewBox="0 0 180 28"
+          width="180"
+          height="28"
+          aria-hidden="true"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <line x1="6" y1="14" x2="64" y2="14" />
+          <path d="M74 17l14-6 12-4-3 6-14 5-9-1z" />
+          <path d="M88 11l14 6" />
+          <circle cx="90" cy="14" r="1.5" fill="currentColor" stroke="none" />
+          <line x1="116" y1="14" x2="174" y2="14" />
+        </svg>
+        <h1>A Barbeira</h1>
+      </div>
 
-      <nav id="navegacao-principal" class="site-nav" aria-label="Navegação principal">
-        <ul class="nav-list">
-          <li><a href="#servicos">Serviços</a></li>
-          <li><a href="#espaco">A barbearia</a></li>
+      <p class="masthead-lead">
+        Barbearia tradicional em Oliveirinha conduzida por Marta Dalila. Cortes de cabelo para homem e criança, barba aparada e barbear clássico à navalha e toalha quente.
+      </p>
+
+      <nav class="page-nav" aria-label="Navegação da página">
+        <ul class="page-nav-list">
+          <li><a href="#servicos">Quadro de serviços</a></li>
           <li><a href="#horario">Horário</a></li>
-          <li><a href="#contactos">Localização</a></li>
+          <li><a href="#oficio">O ofício</a></li>
+          <li><a href="#mapa">Mapa e morada</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="conteudo">
-    <section id="topo" class="hero">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <p class="hero-location">Barbearia em Oliveirinha, Aveiro</p>
-          <h1>A Barbeira</h1>
-          <p class="hero-lead">
-            Espaço de barbearia tradicional em Oliveirinha conduzido por Dalila Marques, Oficial de Barbeiro, com cortes para homem e criança e cuidados de barba.
+    <section id="servicos" class="board-section" aria-labelledby="titulo-servicos">
+      <div class="container">
+        <div class="service-board">
+          <div class="service-board-frame">
+            <header class="board-header">
+              <div class="board-header-text">
+                <h2 id="titulo-servicos">Quadro de serviços</h2>
+                <p class="board-subtitle">Atendimento por marcação telefónica</p>
+              </div>
+              <a class="btn btn-primary" href="tel:+351919111116">
+                Ligar para marcar · 919 111 116
+              </a>
+            </header>
+
+            <div class="board-columns">
+              <div class="board-group">
+                <h3>Cabelo</h3>
+                <ul class="board-list">
+                  <li class="board-item">
+                    <span class="item-name">Corte de cabelo</span>
+                    <span class="item-dots" aria-hidden="true"></span>
+                    <span class="item-detail">Homem e criança</span>
+                  </li>
+                  <li class="board-item">
+                    <span class="item-name">Lavar e pentear</span>
+                    <span class="item-dots" aria-hidden="true"></span>
+                    <span class="item-detail">Lavagem e finalização</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="board-group">
+                <h3>Barba e navalha</h3>
+                <ul class="board-list">
+                  <li class="board-item">
+                    <span class="item-name">Barba</span>
+                    <span class="item-dots" aria-hidden="true"></span>
+                    <span class="item-detail">Aparar e alinhar</span>
+                  </li>
+                  <li class="board-item">
+                    <span class="item-name">Barba com efeitos</span>
+                    <span class="item-dots" aria-hidden="true"></span>
+                    <span class="item-detail">Desenho e contornos definidos</span>
+                  </li>
+                  <li class="board-item">
+                    <span class="item-name">Barba à tesoura e navalha</span>
+                    <span class="item-dots" aria-hidden="true"></span>
+                    <span class="item-detail">Acabamento tradicional</span>
+                  </li>
+                  <li class="board-item">
+                    <span class="item-name">Barba com toalha quente</span>
+                    <span class="item-dots" aria-hidden="true"></span>
+                    <span class="item-detail">Preparação com toalha quente e navalha</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <p class="board-note">
+              Os valores atualizados de cada serviço são confirmados diretamente por telefone no momento da marcação.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="horario" class="schedule-strip" aria-labelledby="titulo-horario">
+      <div class="container">
+        <header class="strip-header">
+          <h2 id="titulo-horario">Horário de funcionamento</h2>
+          <p class="strip-intro">Terça a sábado em Oliveirinha, com horário alargado ao sábado até às 21h00.</p>
+        </header>
+
+        <div class="schedule-grid">
+          <article class="schedule-block" data-days="2,3,4,5">
+            <div class="schedule-block-top">
+              <h3>Terça a sexta-feira</h3>
+              <span class="today-badge" hidden>Hoje</span>
+            </div>
+            <p class="schedule-hours">09:00 – 19:30</p>
+            <p class="schedule-caption">Atendimento mediante marcação telefónica.</p>
+          </article>
+
+          <article class="schedule-block schedule-block-featured" data-days="6">
+            <div class="schedule-block-top">
+              <h3>Sábado</h3>
+              <span class="today-badge" hidden>Hoje</span>
+            </div>
+            <p class="schedule-hours">09:00 – 21:00</p>
+            <p class="schedule-caption">Horário alargado até às 21h00.</p>
+          </article>
+
+          <article class="schedule-block schedule-block-closed" data-days="0,1">
+            <div class="schedule-block-top">
+              <h3>Domingo e segunda-feira</h3>
+              <span class="today-badge" hidden>Hoje</span>
+            </div>
+            <p class="schedule-hours">Encerrado</p>
+            <p class="schedule-caption">Descanso semanal.</p>
+          </article>
+        </div>
+
+        <p class="strip-note">
+          Horário segundo as fichas públicas do estabelecimento; sujeito a confirmação em feriados ou datas específicas.
+        </p>
+      </div>
+    </section>
+
+    <section id="oficio" class="craft-section" aria-labelledby="titulo-oficio">
+      <div class="container craft-grid">
+        <div class="craft-artwork" aria-hidden="true">
+          <svg
+            viewBox="0 0 360 280"
+            width="360"
+            height="280"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect x="12" y="12" width="336" height="256" rx="4" fill="#17263B" stroke="#2B3D59" stroke-width="1.5" />
+            <rect x="22" y="22" width="316" height="236" rx="2" stroke="#2B3D59" stroke-width="1" stroke-dasharray="4 4" />
+
+            <!-- Navalha aberta -->
+            <g stroke="#F5F1E8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M74 176L156 112L170 124L84 188C78 192 70 184 74 176Z" fill="#101B2B" />
+              <path d="M164 118L244 74L250 86L170 124" fill="#A61C24" stroke="#F5F1E8" />
+              <circle cx="164" cy="118" r="3" fill="#F5F1E8" stroke="none" />
+            </g>
+
+            <!-- Tesoura de barbeiro -->
+            <g stroke="#F5F1E8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="242" cy="192" r="14" />
+              <circle cx="276" cy="176" r="14" />
+              <line x1="232" y1="181" x2="178" y2="132" />
+              <line x1="264" y1="168" x2="188" y2="122" />
+              <circle cx="212" cy="152" r="2.5" fill="#A61C24" stroke="#F5F1E8" stroke-width="1.5" />
+            </g>
+
+            <!-- Pente fino -->
+            <g stroke="#C5CDD8" stroke-width="1.8" stroke-linecap="round">
+              <line x1="76" y1="70" x2="186" y2="70" />
+              <line x1="82" y1="70" x2="82" y2="86" />
+              <line x1="92" y1="70" x2="92" y2="86" />
+              <line x1="102" y1="70" x2="102" y2="86" />
+              <line x1="112" y1="70" x2="112" y2="86" />
+              <line x1="122" y1="70" x2="122" y2="86" />
+              <line x1="132" y1="70" x2="132" y2="86" />
+              <line x1="142" y1="70" x2="142" y2="86" />
+              <line x1="152" y1="70" x2="152" y2="86" />
+              <line x1="162" y1="70" x2="162" y2="86" />
+              <line x1="172" y1="70" x2="172" y2="86" />
+              <line x1="182" y1="70" x2="182" y2="86" />
+            </g>
+
+            <!-- Filete carmim -->
+            <line x1="68" y1="224" x2="292" y2="224" stroke="#A61C24" stroke-width="3" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="craft-content">
+          <h2 id="titulo-oficio">O ofício e o espaço</h2>
+          <p class="craft-intro">
+            Atendimento focado nos gestos clássicos da barbearia em Oliveirinha, sem pressas nem intermediários.
           </p>
-          <div class="hero-actions">
+
+          <ul class="craft-facts">
+            <li>
+              <h3>Tradição de barbearia</h3>
+              <p>Cortes para homem e criança, barba aparada e barbear tradicional à tesoura, navalha e toalha quente.</p>
+            </li>
+            <li>
+              <h3>Marcação direta por telefone</h3>
+              <p>Agendamento simples por chamada direta para o 919 111 116, para confirmar hora e serviço no momento.</p>
+            </li>
+            <li>
+              <h3>Espaço totalmente acessível</h3>
+              <p>Estacionamento, entrada ao nível da rua e instalação sanitária acessíveis a cadeira de rodas.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="mapa" class="location-section" aria-labelledby="titulo-mapa">
+      <div class="container">
+        <div class="location-bar">
+          <div class="location-address">
+            <h2 id="titulo-mapa">Como chegar</h2>
+            <p>Rua Professora Justa Ferreira Dias, n.º 72, 3810-867 Oliveirinha, Aveiro</p>
+          </div>
+
+          <div class="location-actions">
+            <a
+              class="btn btn-outline"
+              href="https://www.google.com/maps/search/?api=1&query=Rua+Professora+Justa+Ferreira+Dias+72+3810-867+Oliveirinha+Aveiro"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Abrir direções no Google Maps
+            </a>
             <a class="btn btn-primary" href="tel:+351919111116">
-              Ligar para marcar — 919 111 116
-            </a>
-            <a class="btn btn-secondary" href="#horario">
-              Ver horário e morada
+              Ligar +351 919 111 116
             </a>
           </div>
         </div>
 
-        <aside class="hero-plaque" aria-label="Espaço reservado para o logótipo e resumo de contacto">
-          <div class="logo-placeholder-frame">
-            <span class="logo-placeholder-mark" aria-hidden="true">AB</span>
-            <span class="logo-placeholder-caption">Espaço reservado para o logótipo oficial</span>
-          </div>
-          <dl class="plaque-facts">
-            <div class="plaque-fact">
-              <dt>Marcações</dt>
-              <dd><a href="tel:+351919111116">919 111 116</a></dd>
-            </div>
-            <div class="plaque-fact">
-              <dt>Morada</dt>
-              <dd>Rua Professora Justa Ferreira Dias, n.º 72</dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
-    </section>
-
-    <section id="servicos" class="section">
-      <div class="container">
-        <header class="section-header">
-          <h2>Serviços</h2>
-          <p class="section-intro">
-            Serviços de barbearia tradicional indicados nas fichas públicas do estabelecimento.
-          </p>
-        </header>
-
-        <div class="services-layout">
-          <div class="services-table-wrap">
-            <ul class="service-table">
-              <li class="service-row">
-                <span class="service-name">Corte de cabelo</span>
-                <span class="service-detail">Homem e criança</span>
-              </li>
-              <li class="service-row">
-                <span class="service-name">Lavar e pentear</span>
-                <span class="service-detail">Lavagem e finalização</span>
-              </li>
-              <li class="service-row">
-                <span class="service-name">Barba</span>
-                <span class="service-detail">Aparar e alinhar</span>
-              </li>
-              <li class="service-row">
-                <span class="service-name">Barba com efeitos</span>
-                <span class="service-detail">Desenho e contornos definidos</span>
-              </li>
-              <li class="service-row">
-                <span class="service-name">Barba à tesoura e navalha</span>
-                <span class="service-detail">Acabamento tradicional</span>
-              </li>
-              <li class="service-row">
-                <span class="service-name">Barba com toalha quente</span>
-                <span class="service-detail">Preparação com toalha quente e navalha</span>
-              </li>
-            </ul>
-            <p class="section-note">
-              Os valores atualizados e eventuais serviços complementares são confirmados diretamente por telefone.
-            </p>
-          </div>
-
-          <aside class="booking-panel">
-            <h3>Como marcar</h3>
-            <p>
-              As marcações são feitas por chamada telefónica direta para o telemóvel da barbearia.
-            </p>
-            <a class="btn btn-primary btn-block" href="tel:+351919111116">
-              Ligar 919 111 116
-            </a>
-            <p class="booking-hours-hint">
-              Terça a sexta, 09:00 – 19:30; sábado, 09:00 – 21:00.
-            </p>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section id="espaco" class="section section-tinted">
-      <div class="container">
-        <header class="section-header section-header-split">
-          <div>
-            <h2>A barbearia</h2>
-            <p class="section-intro">
-              Após formação profissional e obtenção da carteira de Oficial de Barbeiro, Dalila Marques abriu A Barbeira em Oliveirinha, num espaço com mobiliário inspirado nas barbearias clássicas.
-            </p>
-          </div>
-        </header>
-
-        <div class="gallery-grid">
-          <figure class="gallery-slot">
-            <div class="gallery-frame" role="img" aria-label="Espaço marcado para fotografia da fachada em Oliveirinha">
-              <span class="gallery-tag">Espaço para fotografia</span>
-              <span class="gallery-subject">Fachada em Oliveirinha</span>
-            </div>
-            <figcaption>Entrada do espaço na Rua Professora Justa Ferreira Dias.</figcaption>
-          </figure>
-
-          <figure class="gallery-slot">
-            <div class="gallery-frame" role="img" aria-label="Espaço marcado para fotografia do interior da barbearia">
-              <span class="gallery-tag">Espaço para fotografia</span>
-              <span class="gallery-subject">Interior da barbearia</span>
-            </div>
-            <figcaption>Ambiente com mobiliário e detalhes de inspiração clássica.</figcaption>
-          </figure>
-
-          <figure class="gallery-slot">
-            <div class="gallery-frame" role="img" aria-label="Espaço marcado para fotografia da cadeira e utensílios">
-              <span class="gallery-tag">Espaço para fotografia</span>
-              <span class="gallery-subject">Cadeira e utensílios</span>
-            </div>
-            <figcaption>Zona de trabalho com tesouras, navalha e toalhas quentes.</figcaption>
-          </figure>
-
-          <figure class="gallery-slot">
-            <div class="gallery-frame" role="img" aria-label="Espaço marcado para fotografia de detalhe de corte e barba">
-              <span class="gallery-tag">Espaço para fotografia</span>
-              <span class="gallery-subject">Detalhe de corte e barba</span>
-            </div>
-            <figcaption>Acabamentos de cabelo e barba realizados no salão.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="horario" class="section">
-      <div class="container hours-layout">
-        <header class="section-header">
-          <h2>Horário</h2>
-          <p class="section-intro">Atendimento mediante marcação telefónica.</p>
-        </header>
-
-        <div class="hours-card">
-          <dl class="hours-list">
-            <div class="hours-row">
-              <dt>Terça a sexta-feira</dt>
-              <dd>09:00 – 19:30</dd>
-            </div>
-            <div class="hours-row">
-              <dt>Sábado</dt>
-              <dd>09:00 – 21:00</dd>
-            </div>
-            <div class="hours-row hours-row-closed">
-              <dt>Domingo e segunda-feira</dt>
-              <dd>Encerrado</dd>
-            </div>
-          </dl>
-          <p class="hours-note">
-            Horário segundo a ficha pública do Google; sujeito a confirmação em feriados ou datas específicas.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="contactos" class="section section-tinted">
-      <div class="container">
-        <header class="section-header">
-          <h2>Localização e contactos</h2>
-          <p class="section-intro">Rua Professora Justa Ferreira Dias, n.º 72, 3810-867 Oliveirinha, Aveiro</p>
-        </header>
-
-        <div class="contact-grid">
-          <div class="contact-details">
-            <dl class="contact-list">
-              <div class="contact-item">
-                <dt>Morada</dt>
-                <dd>
-                  <p>Rua Professora Justa Ferreira Dias, n.º 72<br>3810-867 Oliveirinha, Aveiro</p>
-                  <a
-                    class="text-link"
-                    href="https://www.google.com/maps/search/?api=1&query=Rua+Professora+Justa+Ferreira+Dias+72+3810-867+Oliveirinha+Aveiro"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Abrir no Google Maps
-                  </a>
-                </dd>
-              </div>
-
-              <div class="contact-item">
-                <dt>Telefone para marcações</dt>
-                <dd>
-                  <a class="contact-value" href="tel:+351919111116">+351 919 111 116</a>
-                </dd>
-              </div>
-
-              <div class="contact-item">
-                <dt>Acessibilidade</dt>
-                <dd>
-                  <p>Estacionamento, entrada e WC acessíveis a cadeira de rodas.</p>
-                </dd>
-              </div>
-            </dl>
-          </div>
-
-          <div class="map-frame">
-            <iframe
-              title="Mapa da localização de A Barbeira em Oliveirinha, Aveiro"
-              src="https://maps.google.com/maps?q=Rua+Professora+Justa+Ferreira+Dias+72+3810-867+Oliveirinha+Aveiro&t=&z=16&ie=UTF8&iwloc=&output=embed"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-            ></iframe>
-          </div>
+        <div class="map-frame">
+          <iframe
+            title="Mapa da localização d'A Barbeira em Oliveirinha, Aveiro"
+            src="https://maps.google.com/maps?q=Rua+Professora+Justa+Ferreira+Dias+72+3810-867+Oliveirinha+Aveiro&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
         </div>
       </div>
     </section>
@@ -279,21 +287,22 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-brand">A Barbeira — Oliveirinha, Aveiro</p>
+      <p class="footer-brand">A Barbeira · Oliveirinha, Aveiro</p>
       <p class="footer-note">Página de demonstração sem sistema de marcações online.</p>
     </div>
   </footer>
 
-  <a
-    class="call-float"
-    href="tel:+351919111116"
-    aria-label="Ligar para marcar (919 111 116)"
-  >
-    <svg class="call-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-    </svg>
-    <span>Ligar para marcar</span>
-  </a>
+  <div class="mobile-call-bar">
+    <div class="mobile-call-bar-inner">
+      <div class="mobile-call-info">
+        <span class="mobile-call-label">Marcações</span>
+        <span class="mobile-call-number">919 111 116</span>
+      </div>
+      <a class="btn btn-primary mobile-call-btn" href="tel:+351919111116">
+        Ligar agora
+      </a>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>

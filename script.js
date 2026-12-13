@@ -1,37 +1,37 @@
 (() => {
-  const toggleButton = document.querySelector(".menu-toggle");
-  const nav = document.querySelector("#navegacao-principal");
-
-  if (!toggleButton || !nav) {
+  const blocks = document.querySelectorAll(".schedule-block[data-days]");
+  if (!blocks.length) {
     return;
   }
 
-  const navLinks = nav.querySelectorAll("a");
+  const lisbonDay = new Intl.DateTimeFormat("en-US", {
+    weekday: "short",
+    timeZone: "Europe/Lisbon",
+  }).format(new Date());
 
-  function setMenuState(isOpen) {
-    toggleButton.setAttribute("aria-expanded", String(isOpen));
-    toggleButton.setAttribute(
-      "aria-label",
-      isOpen ? "Fechar menu de navegação" : "Abrir menu de navegação"
-    );
-    nav.classList.toggle("is-open", isOpen);
+  const dayMap = {
+    Sun: "0",
+    Mon: "1",
+    Tue: "2",
+    Wed: "3",
+    Thu: "4",
+    Fri: "5",
+    Sat: "6",
+  };
+
+  const todayCode = dayMap[lisbonDay];
+  if (!todayCode) {
+    return;
   }
 
-  toggleButton.addEventListener("click", () => {
-    const isOpen = toggleButton.getAttribute("aria-expanded") === "true";
-    setMenuState(!isOpen);
-  });
-
-  navLinks.forEach((link) => {
-    link.addEventListener("click", () => {
-      setMenuState(false);
-    });
-  });
-
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && nav.classList.contains("is-open")) {
-      setMenuState(false);
-      toggleButton.focus();
+  blocks.forEach((block) => {
+    const days = block.getAttribute("data-days")?.split(",") || [];
+    if (days.includes(todayCode)) {
+      block.setAttribute("data-today", "true");
+      const badge = block.querySelector(".today-badge");
+      if (badge) {
+        badge.hidden = false;
+      }
     }
   });
 })();
