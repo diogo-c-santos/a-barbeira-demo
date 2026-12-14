@@ -119,7 +119,7 @@ button:focus-visible {
 .masthead {
   background-color: var(--navy);
   color: var(--on-navy);
-  padding-block: 2rem 5.5rem;
+  padding-block: 1.1rem 4rem;
 }
 
 .masthead-inner {
@@ -136,7 +136,7 @@ button:focus-visible {
   justify-content: center;
   align-items: center;
   gap: 0.4rem 1.5rem;
-  padding-bottom: 1.5rem;
+  padding-bottom: 0.85rem;
   border-bottom: 1px solid var(--rule-dark);
   font-size: 0.9rem;
   color: var(--on-navy-muted);
@@ -155,34 +155,30 @@ button:focus-visible {
 }
 
 .masthead-title-wrap {
-  margin-top: 2rem;
+  margin-top: 1.1rem;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.75rem;
-}
-
-.masthead-emblem {
-  color: var(--on-navy-muted);
+  gap: 0;
 }
 
 .masthead h1 {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(2.5rem, 9vw, 4.4rem);
+  font-size: clamp(2.2rem, 7.5vw, 3.5rem);
   line-height: 1.02;
   letter-spacing: -0.02em;
 }
 
 .masthead-lead {
-  margin-top: 1.1rem;
+  margin-top: 0.6rem;
   max-width: 56ch;
   color: var(--on-navy-muted);
-  font-size: 1.05rem;
+  font-size: 1rem;
 }
 
 .page-nav {
-  margin-top: 1.75rem;
+  margin-top: 1.05rem;
 }
 
 .page-nav-list {
@@ -195,8 +191,8 @@ button:focus-visible {
 .page-nav-list a {
   display: inline-flex;
   align-items: center;
-  min-height: 2.75rem;
-  padding: 0.45rem 0.9rem;
+  min-height: 2.4rem;
+  padding: 0.35rem 0.8rem;
   border: 1px solid var(--rule-dark);
   border-radius: var(--radius);
   text-decoration: none;
@@ -250,7 +246,7 @@ button:focus-visible {
 
 /* Quadro de Serviços (Protagonista) */
 .board-section {
-  margin-top: -3.25rem;
+  margin-top: -2.75rem;
   padding-bottom: 3.5rem;
 }
 
@@ -610,7 +606,7 @@ button:focus-visible {
 
 @media (min-width: 768px) {
   .masthead {
-    padding-block: 2.5rem 6.25rem;
+    padding-block: 1.35rem 4.25rem;
   }
 
   .masthead-meta {
